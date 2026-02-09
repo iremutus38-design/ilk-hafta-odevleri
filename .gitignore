@@ -1,0 +1,17 @@
+# Bağımlılıklar (Çok ağır olduğu için GitHub'a gitmez)
+node_modules/
+
+# Local ayarlar ve gizli şifreler (GÜVENLİK İÇİN ŞART!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build çıktıları
+dist/
+build/
+
+# IDE ayarları
+.vscode/
+.idea/
